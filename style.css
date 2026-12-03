@@ -1,0 +1,206 @@
+
+* {
+  box-sizing: border-box;
+}
+
+
+
+body {
+  margin: 0;
+  font-family: monospace, Helvetica, sans-serif;
+  font-weight: 800;
+  background-color: #7fc4e8; 
+  background-image: url("https://static.wikia.nocookie.net/cnas/images/7/76/Bob%27s_Burgers_title.png/revision/latest/scale-to-width-down/1200?cb=20221018184049g");
+  background-size: cover;
+  background-position: center top;
+  background-repeat: no-repeat;
+  background-attachment: fixed; 
+}
+
+* {box-sizing:border-box}
+
+
+.slideshow-wrapper {
+  float: left;
+  width: fit-content;
+  margin-right: 30px;
+  margin-bottom: 15px;
+}
+
+h3 {
+  clear: both;
+}
+
+
+.slideshow-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.slideshow-container {
+  position: relative;
+}
+
+
+.mySlides { display: none; }
+.mySlides img { display: block; }
+
+
+.prev, .next {
+  padding: 8px 12px;
+  color: #ee2631;
+  font-weight: bold;
+  font-size: 18px;
+  cursor: pointer;
+  user-select: none;
+  text-decoration: none;
+  transition: 0.6s ease;
+  border-radius: 3px;
+}
+
+
+.dots { text-align:left; margin-bottom: 8px;}
+
+
+
+.numbertext {
+  color: #f8df20;
+  font-size: 12px;
+  padding: 8px 12px;
+  position: absolute;
+  top: 0;
+}
+
+
+.dot {
+  cursor: pointer;
+  height: 15px;
+  width: 15px;
+  margin: 0 2px;
+  background-color: #ee2631;
+  border-radius: 50%;
+  display: inline-block;
+  transition: background-color 0.6s ease;
+}
+
+.active, .dot:hover {
+  background-color: #f8df20;
+}
+
+
+.fade {
+  animation-name: fade;
+  animation-duration: 1.5s;
+}
+
+@keyframes fade {
+  from {opacity: .4}
+  to {opacity: 1}
+}
+
+
+header {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+header img {
+  height: 120px;
+  border: 1px solid #0000;
+}
+
+
+.topnav {
+  background-color: #ee2631;
+  overflow: hidden;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+
+.topnav a {
+  float: left;
+  color: #f8df20;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 25px;
+}
+
+.topnav a:hover {
+  background-color: #f8df20;
+  color: #ee2631;
+}
+
+.topnav a.active {
+  background-color: #f8df20;
+  color: #ee2631;
+}
+
+
+main {
+  max-width: 1100px;
+  margin: 0 auto 20px;
+  padding: 30px 40px;
+  background-color: #ffffff;
+  color:#8bbf4f;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+main h1 {
+  font-size: 40px;
+  color: #f18505;
+  font-weight: normal;
+  margin-top: 0;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #ddd; /* lijn onder de titel, zoals bij Fandom */
+}
+
+main h2 {
+  color: #f18505;
+  font-weight: 100;
+}
+
+main h3 {
+  color: #f38505;
+  font-weight: 300;
+}
+
+main h4 {
+  color: #9eb34a;
+  font-weight: 200;
+}
+
+main p {
+  line-height: 1.6;
+}
+
+
+footer {
+  max-width: 1100px;
+  margin: 0 auto 40px;
+  padding: 20px 40px;
+  background-color: #257beb;
+  color: #fff;
+  border-radius: 10px;
+}
+
+footer ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  gap: 20px;
+}
+
+footer a {
+  color: #f8df20;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
